@@ -1,0 +1,5 @@
+# 身份认证系统依赖
+customtkinter>=5.1.0
+cryptography>=42.0.0
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
